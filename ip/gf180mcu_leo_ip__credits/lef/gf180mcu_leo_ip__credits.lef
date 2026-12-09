@@ -1,0 +1,21 @@
+VERSION 5.7 ;
+  NOWIREEXTENSIONATPIN ON ;
+  DIVIDERCHAR "/" ;
+  BUSBITCHARS "[]" ;
+MACRO gf180mcu_leo_ip__credits
+  CLASS BLOCK ;
+  FOREIGN gf180mcu_leo_ip__credits ;
+  ORIGIN 0.000 0.000 ;
+  SIZE 219.750 BY 93.000 ;
+  OBS
+      LAYER Metal1 ;
+        RECT 0.0 0.0 219.750 93.000 ;
+      LAYER Metal2 ;
+        RECT 0.0 0.0 219.750 93.000 ;
+      LAYER Metal3 ;
+        RECT 0.0 0.0 219.750 93.000 ;
+      LAYER Metal4 ;
+        RECT 0.0 0.0 219.750 93.000 ;
+  END
+END gf180mcu_leo_ip__credits
+END LIBRARY

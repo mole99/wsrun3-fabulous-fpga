@@ -403,7 +403,8 @@ module chip_top #(
     // wafer.space logo - can be removed if desired
     (* keep *) gf180mcu_ws_ip__logo wafer_space_logo ();
 
-    (* keep *) gf180mcu_ws_ip__credits credits ();
+    // credits
+    (* keep *) gf180mcu_leo_ip__credits credits ();
 
 endmodule
 

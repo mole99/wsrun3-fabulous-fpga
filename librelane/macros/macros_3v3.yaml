@@ -78,19 +78,19 @@ MACROS:
         location: [26, "expr::$DIE_AREA[3] - 169.25"]
         orientation: N
 
-  gf180mcu_ws_ip__credits:
+  gf180mcu_leo_ip__credits:
     gds:
-      - dir::../ip/gf180mcu_ws_ip__credits/gds/gf180mcu_ws_ip__credits.gds
+      - dir::../ip/gf180mcu_leo_ip__credits/gds/gf180mcu_leo_ip__credits.gds
     lef:
-      - dir::../ip/gf180mcu_ws_ip__credits/lef/gf180mcu_ws_ip__credits.lef
+      - dir::../ip/gf180mcu_leo_ip__credits/lef/gf180mcu_leo_ip__credits.lef
     vh:
-      - dir::../ip/gf180mcu_ws_ip__credits/vh/gf180mcu_ws_ip__credits.v
+      - dir::../ip/gf180mcu_leo_ip__credits/vh/gf180mcu_leo_ip__credits.vh
     lib:
       "*":
-        - dir::../ip/gf180mcu_ws_ip__credits/lib/gf180mcu_ws_ip__credits.lib
+        - dir::../ip/gf180mcu_leo_ip__credits/lib/gf180mcu_leo_ip__credits.lib
     instances:
       credits:
-        location: [3762.75, 26]
+        location: ["expr::($DIE_AREA[2] - (219.75 + 26))", 26]
         orientation: N
 
   # 3.3V SRAM
