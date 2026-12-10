@@ -9,7 +9,7 @@
   };
 
   inputs = {
-    librelane.url = "github:librelane/librelane/3.1.0rc1";
+    librelane.url = "github:librelane/librelane/dev";
   };
 
   outputs =
