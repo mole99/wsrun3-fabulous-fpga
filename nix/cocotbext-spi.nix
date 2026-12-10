@@ -6,6 +6,7 @@
   setuptools-scm,
   python,
   cocotb,
+  pytest,
   stdenv,
 }:
 
@@ -26,7 +27,11 @@ buildPythonPackage rec {
   nativeBuildInputs = [ setuptools-scm ];
 
   buildInputs = [ setuptools ];
-  propagatedBuildInputs = [ cocotb ];
+  propagatedBuildInputs = [ cocotb pytest ];
+
+  pythonRelaxDeps = [
+    "cocotb"
+  ];
 
   postPatch = ''
   '';
