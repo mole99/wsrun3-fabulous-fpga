@@ -533,7 +533,7 @@ def chip_top_runner():
         proj_path / "../ip/gf180mcu_ws_ip__qrcode_id/vh/gf180mcu_ws_ip__qrcode_id.v",
         proj_path / "../ip/gf180mcu_ws_ip__shuttle_id/vh/gf180mcu_ws_ip__shuttle_id.v",
         proj_path / "../ip/gf180mcu_ws_ip__project_id/vh/gf180mcu_ws_ip__project_id.v",
-        proj_path / "../ip/gf180mcu_ws_ip__credits/vh/gf180mcu_ws_ip__credits.v",
+        proj_path / "../ip/gf180mcu_leo_ip__credits/vh/gf180mcu_leo_ip__credits.v",
     ]
     
     # Tiles
