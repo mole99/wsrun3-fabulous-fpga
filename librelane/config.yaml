@@ -247,5 +247,15 @@ INSERT_ECO_DIODES:
 - target: i_chip_core.fabric_wrapper.classic_fabric_wsrun3/Tile_X0Y13_B_OUT_top
 - target: i_chip_core.fabric_wrapper.classic_fabric_wsrun3/Tile_X0Y13_C_OUT_top
 - target: i_chip_core.fabric_wrapper.classic_fabric_wsrun3/Tile_X0Y13_D_OUT_top
+- target: i_chip_core.fabric_wrapper.classic_fabric_wsrun3/FrameData[252]
+
+- target: i_chip_core.fabric_wrapper.classic_fabric_wsrun3/Tile_X0Y2_B_PD_top
+- target: i_chip_core.fabric_wrapper.classic_fabric_wsrun3/Tile_X0Y2_D_PD_top
+- target: i_chip_core.fabric_wrapper.classic_fabric_wsrun3/Tile_X0Y6_A_PU_top
+- target: i_chip_core.fabric_wrapper.classic_fabric_wsrun3/Tile_X0Y8_A_PD_top
+- target: i_chip_core.fabric_wrapper.classic_fabric_wsrun3/Tile_X0Y8_D_PD_top
+- target: i_chip_core.fabric_wrapper.classic_fabric_wsrun3/Tile_X0Y10_D_PD_top
+- target: i_chip_core.fabric_wrapper.classic_fabric_wsrun3/Tile_X0Y12_A_IN_top
+- target: i_chip_core.fabric_wrapper.classic_fabric_wsrun3/Tile_X0Y12_C_CS_top
 
 #DESIGN_REPAIR_MAX_WIRE_LENGTH: 1000
