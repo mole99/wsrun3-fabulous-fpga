@@ -235,31 +235,31 @@ jobs:
           TESTCASE=all_ones nix develop --command make sim
           # cocotb also returns 0 upon failure
           # check the simulation results
-          ! grep failure cocotb/sim_build/results.xml
+          grep 'errors="0" failures="0"' cocotb/sim_build/results.xml
       - name: Run RTL simulation (all_zeros)
         run: |
           TESTCASE=all_zeros nix develop --command make sim
           # cocotb also returns 0 upon failure
           # check the simulation results
-          ! grep failure cocotb/sim_build/results.xml
+          grep 'errors="0" failures="0"' cocotb/sim_build/results.xml
       - name: Run RTL simulation (counter_top)
         run: |
           TESTCASE=counter_top nix develop --command make sim
           # cocotb also returns 0 upon failure
           # check the simulation results
-          ! grep failure cocotb/sim_build/results.xml
+          grep 'errors="0" failures="0"' cocotb/sim_build/results.xml
       - name: Run RTL simulation (trigger_slot)
         run: |
           TESTCASE=trigger_slot nix develop --command make sim
           # cocotb also returns 0 upon failure
           # check the simulation results
-          ! grep failure cocotb/sim_build/results.xml
+          grep 'errors="0" failures="0"' cocotb/sim_build/results.xml
       - name: Run RTL simulation (memory_init)
         run: |
           TESTCASE=memory_init nix develop --command make sim
           # cocotb also returns 0 upon failure
           # check the simulation results
-          ! grep failure cocotb/sim_build/results.xml
+          grep 'errors="0" failures="0"' cocotb/sim_build/results.xml
       - name: Implement the Chip
         if: success() || failure()
         run: |
@@ -291,4 +291,4 @@ jobs:
       #    nix develop --command make sim-gl
       #    # cocotb also returns 0 upon failure
       #    # check the simulation results
-      #    ! grep failure cocotb/sim_build/results.xml
+      #    grep 'errors="0" failures="0"' cocotb/sim_build/results.xml
