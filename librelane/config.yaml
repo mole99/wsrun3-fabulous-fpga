@@ -253,6 +253,7 @@ INSERT_ECO_DIODES:
 - target: i_chip_core.fabric_wrapper.classic_fabric_wsrun3/Tile_X0Y2_D_PD_top
 - target: i_chip_core.fabric_wrapper.classic_fabric_wsrun3/Tile_X0Y6_A_PU_top
 - target: i_chip_core.fabric_wrapper.classic_fabric_wsrun3/Tile_X0Y8_A_PD_top
+- target: i_chip_core.fabric_wrapper.classic_fabric_wsrun3/Tile_X0Y8_C_EN_top
 - target: i_chip_core.fabric_wrapper.classic_fabric_wsrun3/Tile_X0Y8_D_PD_top
 - target: i_chip_core.fabric_wrapper.classic_fabric_wsrun3/Tile_X0Y10_D_PD_top
 - target: i_chip_core.fabric_wrapper.classic_fabric_wsrun3/Tile_X0Y12_A_IN_top
