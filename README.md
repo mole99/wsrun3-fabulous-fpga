@@ -1,34 +1,43 @@
-# gf180mcu FABulous FPGA (3.3V)
+# wafer.space FABulous FPGA
 
-This is an improved version of my FABulous FPGA on wafer.space run 1 and 2. Notably, it uses 3.3V standard cells and SRAM macros, as well as 3.3V/5V compatible I/O cells. 
+This is an improved version of my FABulous FPGA on wafer.space runs 1 and 2.
+The major changes in this version are the addition of the `MUL_8x8` primitives, an on-board PoR circuit, automatic SRAM initialization and a timing model generated using FABulous for all available corners.
 
 <p align="center">
   <a href="img/chip_top_gf180mcu_custom_white.png">
-    <img src="img/chip_top_gf180mcu_custom_white.png" alt="GF180MCU FABulous FPGA (3.3V)" width=45%>
+    <img src="img/chip_top_gf180mcu_custom_white.png" alt="wafer.space FABulous FPGA" width=45%>
   </a>
 </p>
 
+- 3.3V core voltage
+- 3.3V/5V compatible I/O cells
+- Power-on-reset circuit
+- Fabric timing model for 9 different corners: `[min|nom|max]_[ss_125C_3v00|tt_025C_3v30|ff_n40C_3v60]`
+
 | Primitive | Available | Description |
 |---|---|---|
-| FABULOUS_LC | 624  | Logic cells with LUT4+FF and carry-chain. |
+| FABULOUS_LC | 520  | Logic cells with LUT4+FF and carry-chain. |
 | GF_IOBUF | 48  | Input/output buffer. Configurable input type (cmos/schmitt), slew rate (fast/slow), pull-up, pull-down. |
 | IDDR | 48  | Input double data rate buffer. |
 | ODDR | 48  | Output double data rate buffer. |
-| GBUF | 4  | Global buffer to supply clock, reset and enable to the flip-flops. |
+| GBUF | 4  | Global buffer to supply clock, reset and enable to the primitives. |
 | RAM_32x4_2R_1W | 13 | RAM that is 4 bit wide and 32 words deep. It has two read ports and one write port. |
+| MUL_8x8 | 13 | 8x8 bit multipliers, with selectable input and output registers. |
 | GF_SRAM_1024x8_1RW | 13 | SRAM with 1024x8 bits of data and one synchronous read/write port. |
 | SYS_RESET | 1 | Can be used to reset the design after configuration. |
 | WARMBOOT | 1 | Reconfigure the FPGA from one of 16 slots. |
 
+The `GF_SRAM_1024x8_1RW` primitives can now be initialized by the user design, for example, through a `$readmemh` call.
+
 ## Dependencies
 
-Too manage all dependencies, the project template includes a Nix shell with all the required tools.
+Too manage the dependencies, the project template includes a Nix shell with all the required tools.
 Install Nix and LibreLane by following the Nix-based installation instructions: https://librelane.readthedocs.io/en/latest/installation/nix_installation/index.html
 To activate the shell, simply run `nix-shell` in the root directory of this repository. The subsequent steps assume that you are in the Nix shell of the project template.
 
 ## Prerequisites
 
-The project template uses the open_pdks gf180mcuD variant of the PDK.
+The project template uses the open-pdks gf180mcuD variant of the PDK.
 To clone the latest PDK version via [Ciel](https://github.com/fossi-foundation/ciel), run `make clone-pdk`.
 
 ## Implement the Design
