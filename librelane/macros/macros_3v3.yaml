@@ -174,18 +174,6 @@ MACROS:
   #      location: [1750, 495]
   #      orientation: N
 
-  #simple_por:
-  #  gds:
-  #    - dir::../ip/simple_por/gds/simple_por.gds.gz
-  #  lef:
-  #    - dir::../ip/simple_por/lef/simple_por.lef
-  #  nl:
-  #    - dir::../ip/simple_por/verilog/simple_por.v
-  #  instances:  
-  #    i_chip_core.por_inst:
-  #      location: [2617, 510]
-  #      orientation: MX
-
   gf180mcu_ocd_ip__por:
     gds:
       - dir::../ip/gf180mcu_ocd_ip__por/gds/gf180mcu_ocd_ip__por.gds.gz
@@ -211,9 +199,8 @@ MACROS:
         orientation: N
 
 RSZ_DONT_TOUCH_LIST:
-- i_chip_core.por_inst/por
-- i_chip_core.por_inst/porb
-- npor
+# The PoR already has a very strong buffer
+- i_chip_core.por_porb
 
 # This is an alternative method compared to
 # specifying the power connections in the RTL
