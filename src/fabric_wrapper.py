@@ -42,7 +42,7 @@ with open('fabric_wrapper.sv', 'w') as f:
     
     // Output ports to memories
     input logic [NUM_MEMORIES-1:0] sram_config_enable_i,
-    input logic sram_config_we_i,
+    input logic sram_config_sample_i,
     input logic [MEMORY_ADDR_WIDTH-1:0] sram_config_address_i,
     input logic [MEMORY_DATA_WIDTH-1:0] sram_config_data_i,
         """)
@@ -181,9 +181,9 @@ with open('fabric_wrapper.sv', 'w') as f:
             print(f"""    // SRAM {i} instance
 
     gf180mcu_ocd_ip_sram__sram1024x8m8wm1 sram_{i} (
-      .CLK      (sys_reset_i ? clk_i : fabric_sram{i}_clk_o),
+      .CLK      (sys_reset_i ? sram_config_sample_i : fabric_sram{i}_clk_o),
       .CEN      (sys_reset_i ? !sram_config_enable_i[{i}] : fabric_sram{i}_cen_o),   //Chip Enable, negative
-      .GWEN     (sys_reset_i ? !sram_config_we_i : fabric_sram{i}_gwen_o),  //Global Write Enable, negative
+      .GWEN     (sys_reset_i ? 1'b0 : fabric_sram{i}_gwen_o),  //Global Write Enable, negative
       .WEN      (sys_reset_i ? 8'b0 : fabric_sram{i}_wen_o),   //Write Enable, negative
       .A        (sys_reset_i ? sram_config_address_i : fabric_sram{i}_a_o),
       .D        (sys_reset_i ? sram_config_data_i : fabric_sram{i}_d_o),

@@ -368,7 +368,7 @@ module chip_core #(
     localparam MEMORY_ADDR_WIDTH = 10;
 
     wire [NUM_MEMORIES-1:0] sram_config_enable;
-    wire sram_config_we;
+    wire sram_config_sample;
     wire [MEMORY_ADDR_WIDTH-1:0] sram_config_address;
     wire [MEMORY_DATA_WIDTH-1:0] sram_config_data;
 
@@ -395,7 +395,7 @@ module chip_core #(
         
         // Output ports to memories
         .sram_config_enable_o   (sram_config_enable),
-        .sram_config_we_o       (sram_config_we),
+        .sram_config_sample_o   (sram_config_sample),
         .sram_config_address_o  (sram_config_address),
         .sram_config_data_o     (sram_config_data)
     );
@@ -414,7 +414,7 @@ module chip_core #(
         .FrameStrobe_i  (FrameStrobe),
         
         .sram_config_enable_i   (sram_config_enable),
-        .sram_config_we_i       (sram_config_we),
+        .sram_config_sample_i   (sram_config_sample),
         .sram_config_address_i  (sram_config_address),
         .sram_config_data_i     (sram_config_data),
         
