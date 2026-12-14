@@ -76,11 +76,11 @@ IGNORE_DISCONNECTED_MODULES:
 # Clock
 CLOCK_PORT: clk_PAD
 CLOCK_NET: clk_pad/Y
-CLOCK_PERIOD: 13.2 # ~75 MHz
+CLOCK_PERIOD: 13.334 # ~75 MHz
 
 # Overfix hold violations
-PL_RESIZER_HOLD_SLACK_MARGIN: 0.35
-GRT_RESIZER_HOLD_SLACK_MARGIN: 0.3
+PL_RESIZER_HOLD_SLACK_MARGIN: 0.4
+GRT_RESIZER_HOLD_SLACK_MARGIN: 0.35
 
 # Increase density for more 
 # logic on your die
@@ -248,7 +248,10 @@ INSERT_ECO_DIODES:
 
 - target: i_chip_core.fabric_wrapper.classic_fabric_wsrun3/FrameData[3]
 - target: i_chip_core.fabric_wrapper.classic_fabric_wsrun3/FrameData[8]
+- target: i_chip_core.fabric_wrapper.classic_fabric_wsrun3/FrameData[17]
+- target: i_chip_core.fabric_wrapper.classic_fabric_wsrun3/FrameData[18]
 - target: i_chip_core.fabric_wrapper.classic_fabric_wsrun3/FrameData[182]
+- target: i_chip_core.fabric_wrapper.classic_fabric_wsrun3/FrameData[214]
 - target: i_chip_core.fabric_wrapper.classic_fabric_wsrun3/FrameData[252]
 
 - target: i_chip_core.fabric_wrapper.classic_fabric_wsrun3/Tile_X0Y2_B_PD_top
@@ -257,6 +260,7 @@ INSERT_ECO_DIODES:
 - target: i_chip_core.fabric_wrapper.classic_fabric_wsrun3/Tile_X0Y8_A_PD_top
 - target: i_chip_core.fabric_wrapper.classic_fabric_wsrun3/Tile_X0Y8_C_EN_top
 - target: i_chip_core.fabric_wrapper.classic_fabric_wsrun3/Tile_X0Y8_D_PD_top
+- target: i_chip_core.fabric_wrapper.classic_fabric_wsrun3/Tile_X0Y10_C_EN_top
 - target: i_chip_core.fabric_wrapper.classic_fabric_wsrun3/Tile_X0Y10_D_PD_top
 - target: i_chip_core.fabric_wrapper.classic_fabric_wsrun3/Tile_X0Y12_A_IN_top
 - target: i_chip_core.fabric_wrapper.classic_fabric_wsrun3/Tile_X0Y12_C_CS_top
