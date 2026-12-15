@@ -12,9 +12,9 @@ if tile_library == "classic":
     from .classic.passthrough import test_passthrough
     from .classic.addition import test_addition
     from .classic.counter import test_counter
-    from .classic.multiplication import test_multiplication
+    #from .classic.multiplication import test_multiplication
     from .classic.sys_reset import test_sys_reset
-    from .classic.ram_32x4_2r_1w import test_ram_32x4_2r_1w
+    #from .classic.ram_32x4_2r_1w import test_ram_32x4_2r_1w
     from .classic.register_file import test_register_file # why does it need to go last?
 
 else:

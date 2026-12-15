@@ -250,6 +250,8 @@ INSERT_ECO_DIODES:
 - target: i_chip_core.fabric_wrapper.classic_fabric_wsrun3/FrameData[8]
 - target: i_chip_core.fabric_wrapper.classic_fabric_wsrun3/FrameData[17]
 - target: i_chip_core.fabric_wrapper.classic_fabric_wsrun3/FrameData[18]
+- target: i_chip_core.fabric_wrapper.classic_fabric_wsrun3/FrameData[21]
+- target: i_chip_core.fabric_wrapper.classic_fabric_wsrun3/FrameData[27]
 - target: i_chip_core.fabric_wrapper.classic_fabric_wsrun3/FrameData[182]
 - target: i_chip_core.fabric_wrapper.classic_fabric_wsrun3/FrameData[214]
 - target: i_chip_core.fabric_wrapper.classic_fabric_wsrun3/FrameData[252]

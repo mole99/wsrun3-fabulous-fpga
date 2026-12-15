@@ -4,8 +4,8 @@ This is an improved version of my FABulous FPGA on wafer.space runs 1 and 2.
 The major changes in this version are the addition of the `MUL_8x8` primitives, an on-board PoR circuit, automatic SRAM initialization and a timing model generated using FABulous for all available corners.
 
 <p align="center">
-  <a href="img/chip_top_gf180mcu_custom_white.png">
-    <img src="img/chip_top_gf180mcu_custom_white.png" alt="wafer.space FABulous FPGA" width=45%>
+  <a href="img/chip_top.png">
+    <img src="img/chip_top.png" alt="wafer.space FABulous FPGA" width=45%>
   </a>
 </p>
 
